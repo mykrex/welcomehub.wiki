@@ -1,4 +1,4 @@
-# Plan de administración
+# Documentos para la administración
 ---
 - [Plan del proyecto](https://docs.google.com/document/d/1o9AFz2qEqYIVSrlkZMWFUDbFF3N445LUoTqgl-OHwEk/edit?usp=sharing)
 
