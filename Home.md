@@ -2,6 +2,7 @@
 
 Somos un grupo de estudiantes comprometidos en crear soluciones digitales innovadoras que faciliten la integración y el crecimiento de sus empleados, combinando tecnología, diseño y herramientas avanzadas como la inteligencia artificial para mejorar la experiencia de usuario.
 
+
 | Nombre | GitHub | Correo |
 |--------|--------|--------|
 | Maruca Cantu | [@A00834245](https://github.com/A00834245) | a00834245@tec.mx |
