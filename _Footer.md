@@ -1,14 +1,17 @@
-### Usuario y Contraseña para acceder a la pagina
+### Administración del proyecto: GitHub Projects [Con el estado actualizado de las historias de usuario]
+https://github.com/users/mykrex/projects/2
 
-usuario@neoris.mx
-
-Temporal123!
-
-### Se está usando GitHub Projects
-[https://github.com/users/mykrex/projects](https://github.com/users/mykrex/projects/2)
-
-### Link del deployment:
+#### Deployment en vercel:
+usuario: gabrieldcruz@neoris.mx
+#### contraseña: Temporal123!
 https://welcomehub-tan.vercel.app/
 
-### Link de evidencias de Sprint, presentaciones demo, portafolio de calidad, y documento de diseño: 
-https://drive.google.com/drive/folders/1cUntr0FM7TXYeiuzabfAdobqBHbnyG2Q?usp=drive_link 
+### Drive que contiene:
+* Evidencias del sprint 1
+* Evidencias del sprint 2
+* Documentación de diseño
+* Presentación demo del sprint 1
+* Presentación demo del sprint 2
+* Portafolio de calidad del sprint 2
+* Roadmap tecnico
+https://drive.google.com/drive/folders/1cUntr0FM7TXYeiuzabfAdobqBHbnyG2Q?usp=drive_link
