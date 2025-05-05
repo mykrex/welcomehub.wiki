@@ -1,5 +1,13 @@
-### Administración del proyecto: GitHub Projects [Con el estado actualizado de las historias de usuario]
+### Administración del proyecto en GitHub Projects:
+
+Roadmap de las historias  en la vista Roadmap
+
+
+
+### Con el estado actualizado de las historias de usuario
+
 https://github.com/users/mykrex/projects/2
+
 
 #### Deployment en vercel:
 usuario: gabrieldcruz@neoris.mx
