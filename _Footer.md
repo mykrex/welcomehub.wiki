@@ -4,8 +4,8 @@ usuario@neoris.mx
 
 Temporal123!
 
-### Issues(Historias de usuarios):
-https://github.com/mykrex/welcomehub/issues
+### Se está usando GitHub Projects
+[https://github.com/users/mykrex/projects](https://github.com/users/mykrex/projects/2)
 
 ### Link del deployment:
 https://welcomehub-tan.vercel.app/
