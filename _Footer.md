@@ -1,10 +1,10 @@
 ### Administración del proyecto en GitHub Projects:
 
-Roadmap de las historias  en la vista Roadmap
+* Roadmap de las historias  en la vista Roadmap
 
+![image](https://github.com/user-attachments/assets/96bfcd9a-3c87-4194-a445-1ef2d17587d0)
 
-
-### Con el estado actualizado de las historias de usuario
+* Con el estado actualizado de las historias de usuario
 
 https://github.com/users/mykrex/projects/2
 
