@@ -10,4 +10,4 @@
 
 - [Presentación final](https://drive.google.com/file/d/10V_3AZprO1HplHSimKBTHsHAYvyhCVL1/view?usp=sharing)
 
-- [Encuesta del usuario final] (https://forms.gle/e11htKTpP1wk6mms7)
+- [Encuesta del usuario final](https://forms.gle/e11htKTpP1wk6mms7)
