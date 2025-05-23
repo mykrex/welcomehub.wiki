@@ -9,3 +9,5 @@
 - [Plan de Pruebas](https://docs.google.com/document/d/1AQaoCk4MrZrp7jg6-bwViIL2t_fcha_5/edit?usp=sharing&ouid=106987482857012650845&rtpof=true&sd=true)
 
 - [Presentación final](https://drive.google.com/file/d/10V_3AZprO1HplHSimKBTHsHAYvyhCVL1/view?usp=sharing)
+
+- [Encuesta del usuario final] (https://forms.gle/e11htKTpP1wk6mms7)
