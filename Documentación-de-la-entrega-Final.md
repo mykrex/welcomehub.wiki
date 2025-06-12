@@ -13,17 +13,18 @@ https://github.com/users/mykrex/projects/2
 
 #### Cuenta de lider del equipo/administrador:
 
-usuario: gabrieldcruz@neoris.mx
 
-contraseña: Temporal123!
+Cuenta de administrador o líder de equipo:
+
+Usuario: valerialopez@neoris.mx 
+
+Contraseña: Temporal123!
 
 #### Cuenta de empleado:
 
-usuario: gabrieldcruz@neoris.mx
+Usuario: fernandomendoza@neoris.mx
 
-contraseña: Temporal123!
-
-
+Contraseña: Mandarina123!
 
 https://welcomehub-tan.vercel.app/
 
