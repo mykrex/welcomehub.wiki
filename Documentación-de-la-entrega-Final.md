@@ -9,17 +9,21 @@
 https://github.com/users/mykrex/projects/2
 
 
-#### Deployment en vercel:
+### Deployment en vercel:
 
-##### Cuenta de lider del equipo/administrador
-
-usuario: gabrieldcruz@neoris.mx
-contraseña: Temporal123!
-
-##### Cuenta de empleado
+#### Cuenta de lider del equipo/administrador:
 
 usuario: gabrieldcruz@neoris.mx
+
 contraseña: Temporal123!
+
+#### Cuenta de empleado:
+
+usuario: gabrieldcruz@neoris.mx
+
+contraseña: Temporal123!
+
+
 
 https://welcomehub-tan.vercel.app/
 
