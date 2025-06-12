@@ -2,7 +2,7 @@
 
 * Roadmap de las historias  en la vista Roadmap
 
-![image](https://github.com/user-attachments/assets/96bfcd9a-3c87-4194-a445-1ef2d17587d0)
+https://github.com/users/mykrex/projects/2/views/9
 
 * Con el estado actualizado de las historias de usuario
 
@@ -27,6 +27,11 @@ contraseña: Temporal123!
 
 https://welcomehub-tan.vercel.app/
 
+### Encuesta de satisfacción
+
+[Encuesta de satisfacción del MVP](https://docs.google.com/forms/d/e/1FAIpQLSeSv3ss66FIrKKxKN-SmcIYEv8-9NdcwTanhrtl9WaBrVCKFg/viewform?usp=header)
+
+
 ### Drive que contiene:
 * Evidencias del sprint 3
 * Evidencias del sprint 4
@@ -38,4 +43,4 @@ https://welcomehub-tan.vercel.app/
 * 
 * 
 
-https://drive.google.com/drive/folders/1cUntr0FM7TXYeiuzabfAdobqBHbnyG2Q?usp=drive_link
+# LINK DEL DRIVE
