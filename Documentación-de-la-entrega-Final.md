@@ -14,25 +14,24 @@ https://github.com/users/mykrex/projects/2
 ##### Cuenta de lider del equipo/administrador
 
 usuario: gabrieldcruz@neoris.mx
-
 contraseña: Temporal123!
 
 ##### Cuenta de empleado
 
 usuario: gabrieldcruz@neoris.mx
-
 contraseña: Temporal123!
-
 
 https://welcomehub-tan.vercel.app/
 
 ### Drive que contiene:
-* Evidencias del sprint 1
-* Evidencias del sprint 2
-* Documentación de diseño
-* Presentación demo del sprint 1
-* Presentación demo del sprint 2
-* Portafolio de calidad del sprint 2
-* Roadmap tecnico
+* Evidencias del sprint 3
+* Evidencias del sprint 4
+* Lecciones aprendidas del proyeto
+* Carta de agradecimiento
+* Documentación de diseño final
+* 
+* Presentación final de WelcomeHub
+* 
+* 
 
 https://drive.google.com/drive/folders/1cUntr0FM7TXYeiuzabfAdobqBHbnyG2Q?usp=drive_link
