@@ -9,6 +9,8 @@ https://github.com/users/mykrex/projects/2/views/9
 https://github.com/users/mykrex/projects/2
 
 
+***
+
 ### Deployment en vercel:
 
 #### Cuenta de lider del equipo/administrador:
@@ -46,3 +48,6 @@ https://welcomehub-tan.vercel.app/
 * [Pruebas de seguridad](https://docs.google.com/spreadsheets/d/1nGiXZw9XVgUdoI_x-OFzhJduVg7A57Kg/edit?usp=sharing&ouid=112462181816271568907&rtpof=true&sd=true)
 * [Presentación final de WelcomeHub](https://drive.google.com/file/d/1rsNhI5M2NtxPFj37PJ4tNwrB-FTdCn0n/view?usp=sharing)
 * [Video de WelcomeHub](https://youtu.be/6T7OmBCh2bw)
+***
+
+***
