@@ -26,7 +26,7 @@ Usuario: fernandomendoza@neoris.mx
 
 Contraseña: Mandarina123!
 
-#### Página al deployment
+#### Página al deployment:
 
 https://welcomehub-tan.vercel.app/
 
