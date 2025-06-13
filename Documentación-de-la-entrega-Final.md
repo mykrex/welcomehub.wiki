@@ -32,10 +32,13 @@ Contraseña: Mandarina123!
 
 https://welcomehub-tan.vercel.app/
 
+***
+
 ### Encuesta de satisfacción
 
 [Encuesta de satisfacción del MVP](https://docs.google.com/forms/d/e/1FAIpQLSeSv3ss66FIrKKxKN-SmcIYEv8-9NdcwTanhrtl9WaBrVCKFg/viewform?usp=header)
 
+***
 
 ### Drive que contiene:
 * [Evidencias del sprint 3](https://drive.google.com/file/d/10HbFFexLCCHj8JNYebEHyZcLqs0OCxt2/view?usp=sharing)
